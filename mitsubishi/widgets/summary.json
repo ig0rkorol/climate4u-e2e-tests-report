@@ -1,1 +1,1 @@
-{"reportName":"climate4U E2E — mitsubishi","testRuns":[],"statistic":{"failed":1,"broken":0,"skipped":0,"passed":10,"unknown":0,"total":11},"time":{"start":1797429645683,"stop":1797429679259,"duration":33576,"minDuration":2301,"maxDuration":7320,"sumDuration":51828}}
+{"reportName":"climate4U E2E — mitsubishi","testRuns":[],"statistic":{"failed":1,"broken":0,"skipped":0,"passed":10,"unknown":0,"total":11},"time":{"start":1797441845620,"stop":1797441879426,"duration":33806,"minDuration":2144,"maxDuration":6410,"sumDuration":53707}}
